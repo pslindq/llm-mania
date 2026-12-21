@@ -1,0 +1,5 @@
+date,model,quant,file_gb,runtime,power,power_mode,context,prompt,tok_s,tokens,time_s,result
+2026-12-21,Qwen3.5-9B,Q8_0,9.53,Vulkan,battery,balanced,8192,trucks,22.77,767,31,correct
+2026-12-21,Qwen3.5-9B,Q4_K_M,5.63,Vulkan,battery,balanced,8192,trucks,35.01,2091,57,correct
+2026-12-21,Qwen3.5-9B,Q4_K_M,5.63,Vulkan,battery,balanced,8192,three-part,35.30,2652,74,3 of 3 correct
+2026-12-21,Qwen3.5-9B,Q8_0,9.53,Vulkan,battery,balanced,8192,three-part,22.72,8074,355,no answer - context limit reached
