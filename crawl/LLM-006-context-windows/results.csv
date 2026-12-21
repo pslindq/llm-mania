@@ -1,0 +1,4 @@
+date,model,quant,context_length,test,codeword_recalled,gpu_memory_gb
+2026-12-21,Qwen3.5-9B,Q4_K_M,4096,before filler,yes,7.5
+2026-12-21,Qwen3.5-9B,Q4_K_M,4096,after filler,no,7.5
+2026-12-21,Qwen3.5-9B,Q4_K_M,32768,same chat after reload,yes,8.3
