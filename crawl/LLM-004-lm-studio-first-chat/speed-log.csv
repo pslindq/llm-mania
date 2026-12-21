@@ -1,0 +1,3 @@
+date,model,quant,file_gb,app_version,runtime,power,mode,context,tokens,tok_per_s
+2026-12-20,Qwen3.5-9B,Q4_K_M,5.63,0.4.32,Vulkan llama.cpp 2.89.0,AC,Performance,8192,5708,35.31
+2026-12-20,Qwen3.5-9B,Q4_K_M,5.63,0.4.32,Vulkan llama.cpp 2.89.0,Battery,Balanced,8192,3200,34.86
